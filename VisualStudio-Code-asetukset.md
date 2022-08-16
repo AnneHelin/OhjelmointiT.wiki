@@ -1,3 +1,37 @@
+# Python -kehitystyöaseman asennus
+
+Kehitysympäristö on luotu VMWare-virtuaalikoneeseen. VMWare-versi on '16.2.4 build-20089737'
+Virtuaalikoneen asetukset ilmenevät seuraavasta taulukosta:
+
+| Asetus | Arvo|
+|--|--|
+ RAM | 8 GB
+ HDD | 60 GB
+ CPU | 4 ydintä
+ NIC | VMWare NAT
+
+## Käyttöjärjestelmä
+
+Virtuaalikoneen käyttöjärjestelmä on Windows 10 Enterprise 21H2 64 bit suomalaisin maa-asetuksin
+
+Käyttäjätunnus: 'AnneH'
+Salasana: 'Q2werty'
+
+Käyttöjärjestelmän asennuksen lisäksi virtuaalikoneeseen on asennettu VMWare Tools.
+
+## Sovellukset
+
+Sovelluskehitystyötä varten koneeseen on asennettu seuraavat sovellukset:
+
+| Ohjelmisto | Versio | Käyttötarkoitus |
+|---|---|---|
+Google Chrome | Version 104.0.5112.81 (64-bit) | Selain
+Mozilla FireFox | 103.02 (64-bit | Selain
+
+
+
+
+
 Welcome to the OhjelmointiT wiki!
 Destination location:
       C:\Users\AnneH\AppData\Local\Programs\Microsoft VS Code
