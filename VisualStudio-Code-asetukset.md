@@ -27,9 +27,17 @@ Sovelluskehitystyötä varten koneeseen on asennettu seuraavat sovellukset:
 |---|---|---|
 Google Chrome | Version 104.0.5112.81 (64-bit) | Selain
 Mozilla FireFox | 103.02 (64-bit | Selain
+Draw.io Desktop | 20.2.3 | Piirto-ohjelma 
+ShareX | 14.1.0 | Kuvaruutukaappaus ja kuvaeditointi
+Git | 2.37.2.2 | Versionhallinta
+Githubb Dekstop | 3.0.5 | Versionhallinta [https://desktop.github.com/](Download for Windows (64-bits)
+Visual Studio Code | 1.70.1 | koodieditori [https://code.visualstudio.com/download]
+Python | 3.9.13 | ohjelmointikieli [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
+
+### Visual Studio Code:n asetukset
 
 
-
+''' 
 
 
 Welcome to the OhjelmointiT wiki!
@@ -47,8 +55,10 @@ Additional tasks:
          Add "Open with Code" action to Windows Explorer directory context menu
          Register Code as an editor for supported file types
          Add to PATH (requires shell restart)
+'''
+### ShareX:N asetukset
 
-
+'''
 Destination location:
       C:\Program Files\ShareX
 
@@ -59,3 +69,4 @@ Additional tasks:
          Create a send to shortcut
       Other tasks:
          Run ShareX when Windows starts
+'''
