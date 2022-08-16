@@ -56,6 +56,8 @@ Additional tasks:
          Register Code as an editor for supported file types
          Add to PATH (requires shell restart)
 '''
+Visualstudio code vaatii toimiakseen Git:n asennuksen. Lisäksi on sallittavaa paikalliselle kiintolevylle tallennetujen PowerShell-skriptien suorittaminen komennolla
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
 ### ShareX:N asetukset
 
 '''
