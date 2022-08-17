@@ -58,6 +58,7 @@ Additional tasks:
 '''
 Visualstudio code vaatii toimiakseen Git:n asennuksen. Lisäksi on sallittavaa paikalliselle kiintolevylle tallennetujen PowerShell-skriptien suorittaminen komennolla
    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+
 ### ShareX:N asetukset
 
 '''
@@ -72,3 +73,6 @@ Additional tasks:
       Other tasks:
          Run ShareX when Windows starts
 '''
+### Python Visual Studio Codessa
+
+Python vaatii joitakin laajennuksia toimiakseen kunnolla. Jotta käyttöjärjestelmän Python-asennus pysyisi puhtaana luodaan virtuaaliympäristö, johon lisäkirjastot assennetaan
